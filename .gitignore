@@ -1,0 +1,4 @@
+sernet.key
+*.part
+/sernet-server
+/sernet-client
